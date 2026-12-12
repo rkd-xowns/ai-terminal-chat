@@ -1,7 +1,7 @@
 # AI Terminal Chat
 
-터미널용 Claude Code(`claude -p`)를 채팅 화면으로 쓰는 맥 앱입니다. 개발자용입니다.
-A small macOS chat window for the Claude Code CLI. For developers.
+터미널용 Claude Code(`claude -p`)를 채팅 화면으로 쓰는 맥·윈도우 앱입니다. 개발자용입니다.
+A small macOS and Windows chat window for the Claude Code CLI. For developers.
 
 > Anthropic과 관계없는 개인 프로젝트입니다. Not affiliated with Anthropic.
 
@@ -16,12 +16,15 @@ A small macOS chat window for the Claude Code CLI. For developers.
 - **정리하고 끝내기**(⌘E): 대화 내용을 프로젝트 `CLAUDE.md`의 '현재 상황'에 정리해 다음 대화가 이어받게 함. 설정에서 켜면 대화가 길어질 때 자동으로 정리. 끝나거나 실패하면 알림
 - **짧은 답**: 인사·되풀이 없이 짧게 답하게 해 출력 토큰을 아낌
 - **토큰 사용량 창**(⌘U): 오늘·최근 7일·폴더별·대화별 사용량, 많이 쓴 메시지, 줄이는 팁
-- 모든 것이 내 맥 안(127.0.0.1)에서만 돎. 대화 기록도 내 맥에만 저장
+- 모든 것이 내 컴퓨터 안(127.0.0.1)에서만 돎. 대화 기록도 내 컴퓨터에만 저장
 
 ## 꼭 필요한 것 (없으면 앱이 안 돎)
+맥:
 - macOS 13 이상, Apple Silicon(M1 이후) 맥
 - [Node.js](https://nodejs.org) (`brew install node` 또는 nvm)
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) 설치 후 터미널에서 `claude`로 한 번 로그인 (내 Claude 요금제/계정을 그대로 씀)
+- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (내 Claude 요금제/계정을 그대로 씀). 처음 실행할 때 없으면 앱 터미널에서 공식 설치를 하고, 로그인이 안 돼 있으면 로그인까지 바로 실행함
+
+윈도우: Windows 10·11(64비트). Node.js는 필요 없고 Claude Code는 위처럼 처음 실행할 때 설치·로그인함
 
 ## 깔아 두면 좋은 것 (앱 메뉴가 이걸 전제로 만들어짐)
 | 무엇 | 왜 | 설치 |
@@ -36,6 +39,13 @@ A small macOS chat window for the Claude Code CLI. For developers.
 1. [최신 릴리스](https://github.com/rkd-xowns/ai-terminal-chat/releases/latest)에서 `AI-Terminal-Chat.zip`을 받아 풀고, 앱을 `응용 프로그램` 폴더로 옮깁니다. Apple 공증을 받은 앱이라 바로 열립니다.
 2. 메뉴 **AI Terminal Chat → 설정…**(⌘,)의 '바꾸기…'나 **작업 폴더 바꾸기…**에서 프로젝트들이 들어 있는 폴더를 고릅니다. 처음엔 `~/dev`가 있으면 그것, 없으면 홈 폴더입니다.
 3. (선택) 위 '깔아 두면 좋은 것'을 준비합니다. 플러그인을 깐 뒤에는 앱을 다시 열어 주세요.
+
+## 윈도우판 설치
+1. [최신 릴리스](https://github.com/rkd-xowns/ai-terminal-chat/releases/latest)에서 `AI-Terminal-Chat-Windows.zip`(약 150MB)을 받아 풀고, 폴더 안의 `AI Terminal Chat.exe`를 실행합니다.
+2. 코드 서명이 없어 'Windows의 PC 보호' 창이 뜨면 **추가 정보 → 실행**을 누릅니다.
+3. 메뉴 **파일 → 작업 폴더 바꾸기…**에서 프로젝트 폴더를 고릅니다.
+
+위 기능 설명의 ⌘는 윈도우에서 Ctrl입니다. 터미널 칸은 PowerShell이고, 아이메시지 폰 알림은 없습니다.
 
 ## 골라 쓰는 기능 (준비가 좀 필요함, 안 써도 앱은 그대로 돎)
 따로 깔거나 적어 넣어야 켜지는 기능입니다. 귀찮으면 건너뛰세요. 준비하지 않으면 그냥 꺼져 있고, 다른 기능에는 영향이 없습니다.
@@ -56,4 +66,4 @@ A small macOS chat window for the Claude Code CLI. For developers.
 ## 라이선스
 무료로 쓸 수 있지만 고치기·다시 배포·코드 가져다 쓰기는 안 됩니다. 자세한 건 [LICENSE](LICENSE). All rights reserved.
 
-터미널 칸은 [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm)(MIT, Copyright (c) 2019-2026 Miguel de Icaza)을 씁니다.
+터미널 칸은 [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm)(MIT, Copyright (c) 2019-2026 Miguel de Icaza)을 씁니다. 윈도우판은 Electron, [xterm.js](https://github.com/xtermjs/xterm.js)(MIT), [node-pty](https://github.com/microsoft/node-pty)(MIT)를 씁니다.
