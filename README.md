@@ -41,7 +41,7 @@ A small macOS and Windows chat window for the Claude Code CLI. For developers.
 3. (선택) 위 '깔아 두면 좋은 것'을 준비합니다. 플러그인을 깐 뒤에는 앱을 다시 열어 주세요.
 
 ## 윈도우판 설치
-1. [최신 릴리스](https://github.com/rkd-xowns/ai-terminal-chat/releases/latest)에서 `AI-Terminal-Chat-Windows.zip`(약 150MB)을 받아 풀고, 폴더 안의 `AI Terminal Chat.exe`를 실행합니다.
+1. [최신 릴리스](https://github.com/rkd-xowns/ai-terminal-chat/releases/latest)에서 `AI-Terminal-Chat-Windows.zip`(약 112MB)을 받아 풀고, `AI Terminal Chat Setup.exe`를 실행합니다. 관리자 권한 없이 내 계정에 설치되고 시작 메뉴에 생깁니다. 지울 때는 Windows 설정의 앱 목록에서 제거합니다.
 2. 코드 서명이 없어 'Windows의 PC 보호' 창이 뜨면 **추가 정보 → 실행**을 누릅니다.
 3. 메뉴 **파일 → 작업 폴더 바꾸기…**에서 프로젝트 폴더를 고릅니다.
 
