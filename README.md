@@ -23,7 +23,7 @@ A small macOS and Windows chat window for the Claude Code CLI. For developers.
 - macOS 13 이상, Apple Silicon(M1 이후) 맥
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (내 Claude 요금제/계정을 그대로 씀). 처음 실행할 때 안내 창에서 설치와 로그인을 함. Claude Pro나 Max 구독 필요
 
-윈도우: Windows 10·11(64비트). Node.js는 필요 없고 Claude Code는 위처럼 처음 실행할 때 설치·로그인함
+윈도우: [윈도우판 저장소](https://github.com/rkd-xowns/ai-terminal-chat-windows)
 
 ## 깔아 두면 좋은 것 (앱 메뉴가 이걸 전제로 만들어짐)
 | 무엇 | 왜 | 설치 |
@@ -39,12 +39,8 @@ A small macOS and Windows chat window for the Claude Code CLI. For developers.
 2. 메뉴 **AI Terminal Chat → 설정…**(⌘,)의 '바꾸기…'나 **작업 폴더 바꾸기…**에서 프로젝트들이 들어 있는 폴더를 고릅니다. 처음엔 `~/dev`가 있으면 그것, 없으면 홈 폴더입니다.
 3. (선택) 위 '깔아 두면 좋은 것'을 준비합니다. 플러그인을 깐 뒤에는 앱을 다시 열어 주세요.
 
-## 윈도우판 설치
-1. [최신 릴리스](https://github.com/rkd-xowns/ai-terminal-chat/releases/latest)에서 `AI-Terminal-Chat-Windows.zip`(약 161MB)을 받아 풀고, `AI Terminal Chat Setup.exe`를 실행합니다. 관리자 권한 없이 내 계정에 설치되고 시작 메뉴에 생깁니다. 지울 때는 Windows 설정의 앱 목록에서 제거합니다.
-2. 코드 서명이 없어 'Windows의 PC 보호' 창이 뜨면 **추가 정보 → 실행**을 누릅니다.
-3. 메뉴 **파일 → 작업 폴더 바꾸기…**에서 프로젝트 폴더를 고릅니다.
-
-위 기능 설명의 ⌘는 윈도우에서 Ctrl입니다. 터미널 칸은 PowerShell이고, 아이메시지 폰 알림은 없습니다.
+## 윈도우판
+윈도우용은 [ai-terminal-chat-windows](https://github.com/rkd-xowns/ai-terminal-chat-windows)에서 따로 받습니다. 버전 번호도 따로 올라갑니다.
 
 ## 골라 쓰는 기능 (준비가 좀 필요함, 안 써도 앱은 그대로 돎)
 따로 깔거나 적어 넣어야 켜지는 기능입니다. 귀찮으면 건너뛰세요. 준비하지 않으면 그냥 꺼져 있고, 다른 기능에는 영향이 없습니다.
