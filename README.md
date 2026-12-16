@@ -21,22 +21,21 @@ A small macOS and Windows chat window for the Claude Code CLI. For developers.
 ## 꼭 필요한 것 (없으면 앱이 안 돎)
 맥:
 - macOS 13 이상, Apple Silicon(M1 이후) 맥
-- [Node.js](https://nodejs.org) (`brew install node` 또는 nvm)
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (내 Claude 요금제/계정을 그대로 씀). 처음 실행할 때 없으면 앱 터미널에서 공식 설치를 하고, 로그인이 안 돼 있으면 로그인까지 바로 실행함
+- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (내 Claude 요금제/계정을 그대로 씀). 처음 실행할 때 안내 창에서 설치와 로그인을 함. Claude Pro나 Max 구독 필요
 
 윈도우: Windows 10·11(64비트). Node.js는 필요 없고 Claude Code는 위처럼 처음 실행할 때 설치·로그인함
 
 ## 깔아 두면 좋은 것 (앱 메뉴가 이걸 전제로 만들어짐)
 | 무엇 | 왜 | 설치 |
 |---|---|---|
-| ponytail 플러그인 | 입력창 옆 **ponytail** 메뉴(끔·lite·full·ultra)가 이 플러그인을 씀. 군더더기 코드와 긴 답을 줄여 토큰을 아낌. 없으면 메뉴가 꺼져 보임 | 터미널에서 `claude` 실행 후 `/plugin marketplace add dietrichgebert/ponytail` → `/plugin install ponytail@ponytail` |
-| `~/.claude/CLAUDE.md` | 짧은 답 말투·작업 규칙을 모든 대화에 적용 | 같이 들어 있는 `CLAUDE.example.md`를 복사해 고쳐 씀(개인정보·비밀 값은 적지 말 것) |
+| ponytail 플러그인 | 입력창 옆 **ponytail** 메뉴(끔·lite·full·ultra)가 이 플러그인을 씀. 군더더기 코드와 긴 답을 줄여 토큰을 아낌. 없으면 메뉴가 꺼져 보임 | 처음 설정 창의 '기본 플러그인'에서 설치(Git 필요). 나중에 깔려면 터미널에서 `claude` 실행 후 `/plugin marketplace add dietrichgebert/ponytail` → `/plugin install ponytail@ponytail` |
+| `~/.claude/CLAUDE.md` | 짧은 답 말투·작업 규칙을 모든 대화에 적용 | 이 저장소의 `CLAUDE.example.md`를 복사해 고쳐 씀(개인정보·비밀 값은 적지 말 것) |
 | [Ollama](https://ollama.com) + `gemma4:26b` | '정리하고 끝내기'와 `/` 명령 한국어 설명을 내 맥에서 처리해 Claude 토큰을 아낌 | Ollama 설치 후 `ollama pull gemma4:26b` (약 16GB, 메모리 32GB 이상 권장) |
 
 다 없어도 채팅·허락 카드·알림 같은 기본 기능은 그대로 씀.
 
 ## 설치
-1. [최신 릴리스](https://github.com/rkd-xowns/ai-terminal-chat/releases/latest)에서 `AI-Terminal-Chat.zip`을 받아 풀고, 앱을 `응용 프로그램` 폴더로 옮깁니다. Apple 공증을 받은 앱이라 바로 열립니다.
+1. [최신 릴리스](https://github.com/rkd-xowns/ai-terminal-chat/releases/latest)에서 `AI-Terminal-Chat.dmg`를 받아 열고, 안의 앱을 두 번 눌러 **설치하기**를 누릅니다. 이어서 Claude Code 설치 → 로그인 → 기본 플러그인(ponytail·unslop, 뺄 수 있음) 순서로 안내합니다. Apple 공증을 받은 앱입니다.
 2. 메뉴 **AI Terminal Chat → 설정…**(⌘,)의 '바꾸기…'나 **작업 폴더 바꾸기…**에서 프로젝트들이 들어 있는 폴더를 고릅니다. 처음엔 `~/dev`가 있으면 그것, 없으면 홈 폴더입니다.
 3. (선택) 위 '깔아 두면 좋은 것'을 준비합니다. 플러그인을 깐 뒤에는 앱을 다시 열어 주세요.
 
